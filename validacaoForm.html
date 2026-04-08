@@ -45,6 +45,15 @@
                     <a class="nav-link" href="cep.html" title="entre em contato"><i class="bi 
 bi-input-cursor-text"></i> API CEP</a>
                 </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="detalhes_pais.html" title="entre em contato"><i class="bi 
+bi-input-cursor-text"></i>
+                        API Dados de Países</a>
+                </li>
+                                                <li class="nav-item">
+                    <a class="nav-link" href="psicum.html" title="entre em contato"><i class="bi 
+bi-input-cursor-text"></i> API piada</a>
+                </li>
             </ul>
         </div>
 
@@ -64,18 +73,35 @@ bi-input-cursor-text"></i> API CEP</a>
                         <!--https://jqueryvalidation.org/documentation/-->
                         <div class="form-group">
                             <label for="txtnome">Nome</label>
-                            <input type="text" class="form-control" placeholder="seu nome aqui" id="txtnome" required
-                                minlength="2" name="txtnome" />
+                            <input type="text" class="form-control" placeholder="Seu nome aqui" id="txtnome" required  name="txtnome" />
                         </div>
                         <div class="form-group">
                             <label for="txtidade">Idade</label>
-                            <input type="number" step="1" class="form-control" id="txtidade" min="18" max="100"
-                                name="txtidade" required />
+                            <input type="number" step="1" class="form-control" placeholder="Sua idade" id="txtidade" name="txtidade" required />
                         </div>
                         <div class="form-group">
                             <label for="txtemail">E-mail</label>
-                            <input type="email" class="form-control" placeholder="seu nome aqui" id="txtemail"
-                                name="txtemail" required />
+                            <input type="email" class="form-control" placeholder="Seu nome aqui" id="txtemail" name="txtemail" required />
+                        </div>
+                                                <div class="form-group">
+                            <label for="txtTelefone">Telefone</label>
+                            <input type="number" class="form-control" placeholder="Seu Telefone" id="txttelefone" name="txttelefone" required />
+                        </div>
+                                                <div class="form-group">
+                            <label for="txtcpf">CPF</label>
+                            <input type="text" class="form-control" placeholder="Seu CPF" id="txtcpf" name="txtcpf" required />
+                        </div>
+                                                <div class="form-group">
+                            <label for="txtsenha">Senha</label>
+                            <input type="password" class="form-control" placeholder="Sua Senha" id="txtsenha" name="txtsenha" required />
+                        </div>
+                                                <div class="form-group">
+                            <label for="txtconfirmar">Confirmar Senha</label>
+                            <input type="password" class="form-control" placeholder="Confirmar Senha" id="txtconfirmar" name="txtconfirmar" required />
+                        </div>
+                                                <div class="form-group">
+                            <label for="txtexperiencia">Experiencia</label>
+                            <input type="text" class="form-control" placeholder="Cite sua Experiencia" id="txtexperiencia" name="txtexperiencia" required />
                         </div>
 
                         <input type="submit" class="btn btn-danger" value="Enviar" />
@@ -179,9 +205,10 @@ bi-input-cursor-text"></i> API CEP</a>
 
     <!--validação-->
     <script src="http://jqueryvalidation.org/files/dist/jquery.validate.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/additional-methods.min.js"></script>
     <!--regras adicionais de validação-->
-    <script src="http://jqueryvalidation.org/files/dist
-            /additional-methods.min.js"></script>
+    <script src="http://jqueryvalidation.org/files/dist/additional-methods.min.js"></script>
     <!--seu script de validação-->
     <script src="js/validacao.js"></script>
 </body>
